@@ -5,7 +5,6 @@
 ### Quick Start
 
 ```bash
-cd HotelBookingSystem/src/HotelBookingSystem
 javac *.java
 java HotelBookingSystem.HotelManagementSystem
 ```
